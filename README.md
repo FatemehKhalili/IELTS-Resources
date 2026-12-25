@@ -91,10 +91,29 @@ It is a comprehensive grammar book, but you don't need to study every chapter wi
 
 ### 🧠 IELTS Vocabulary & Speaking
 
+An **English–Persian** collection of vocabulary, expressions, idioms, and collocations, including 89 Speaking topics.
+
+🔗 [IELTS Vocabulary & Speaking Notes](https://docs.google.com/document/d/1TE9qiDBIe4T7VCcPiKBrHBRoOU3Bp1-clKKqMMAW8nI/edit?usp=sharing)
+
 **Vocabulary**
 
 - **Use Anki for spaced repetition.** [Anki](https://apps.ankiweb.net/) is a flashcard app that helps you review words at regular intervals.
 - **Review the words you learn from Cambridge Reading tests.** Make sure you go over them regularly, because they help a lot in building and expanding your vocabulary for the IELTS exam.
+- **Use vocabulary books.** I recommend these two series:
+  - **English Collocations in Use** (Cambridge): for learning words that naturally go together.
+  - **Oxford Word Skills** (Oxford): for learning and practicing vocabulary by topic.
+
+**Anki decks (English–Persian)**
+
+Download a deck and open it with Anki to import it.
+
+| Deck | Content | Notes |
+|---|---|---|
+| [Cambridge IELTS](anki/cambridge-ielts.apkg?raw=true) | Vocabulary from the Reading passages of book 6 (Tests 1–4), book 7 (Test 1), and book 8 (Test 1) | 651 |
+| [Mindset 1](anki/mindset-1.apkg?raw=true) | Vocabulary from Units 1–8 | 156 |
+| [Mindset 2](anki/mindset-2.apkg?raw=true) | Vocabulary from Units 1–8 | 1,655 |
+| [English Collocations in Use (Intermediate)](anki/english-collocations-in-use-intermediate.apkg?raw=true) | Collocations from Units 19–39 | 900 |
+| [Speaking](anki/speaking.apkg?raw=true) | Vocabulary and expressions for 89 Speaking topics, plus adjectives and idioms | 1,394 |
 
 **Speaking**
 
