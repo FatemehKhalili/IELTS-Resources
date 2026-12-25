@@ -61,7 +61,7 @@ For more topics and sample essays, you can also use the **Makkar IELTS Writing**
 
 - **Plan before you write.** Spend 5 minutes planning your essay before you start writing.
 - **Practice a variety of topics.** This improves your ability to write about different subjects.
-- **Always explain your ideas.** Imagine your reader is a 5-year-old child: keep your ideas simple, support them with evidence as much as you can, and always give examples.
+- **Always explain your ideas.** Imagine your reader is a 5-year-old child: keep your ideas simple, support them with evidence, and always give examples.
 
 ---
 
