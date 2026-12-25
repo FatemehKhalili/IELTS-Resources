@@ -8,6 +8,43 @@ These resources were compiled and organized during my own IELTS preparation and 
 
 ## 📖 Resources
 
+### 📝 IELTS General Guide
+
+In my opinion, **Cambridge books are the best study materials for IELTS**. Here is how I suggest using them:
+
+**1. Start learning: Mindset for IELTS**
+
+The *Mindset for IELTS* books are the best choice for starting your IELTS preparation.
+
+**2. Practice tests: Cambridge IELTS Academic**
+
+This is one of the best Cambridge series for practicing with full tests. The series currently runs from **book 1 to book 21**.
+
+- If your English is at an **intermediate level**, I suggest starting from **book 6**.
+- **Books 18 and later** are the most similar to recent IELTS exams, and naturally, they are also harder.
+
+**3. Extra practice**
+
+If you finish the series and want more practice, these are also good Cambridge resources:
+
+- **The Official Cambridge Guide to IELTS** (Student's Book)
+- **IELTS Trainer** books
+
+**4. Exam simulation and language practice: Testino**
+
+To simulate the IELTS exam and practice your English, you can use [Testino](https://testinno.ir/ielts). All the tests from the Cambridge series mentioned above are available on this website, along with other resources you can use.
+
+It also has some useful features:
+
+- AI-powered Writing correction
+- A vocabulary box for practicing words
+- Grammar practice
+- Typing practice
+
+You need to buy a subscription to use all of the features, but in my opinion, it is really worth the price. You can still use some of the features without a subscription.
+
+---
+
 ### ✍️ IELTS Writing
 
 A collection of vocabulary, paraphrases, collocations, useful phrases, sentence structures, and model answers for **IELTS Writing Task 1 and Task 2**.
@@ -38,7 +75,7 @@ It is a comprehensive grammar book, but you don't need to study every chapter wi
 | **19** | Cause, Effect, Contrast & Condition | Particularly important for Task 2 |
 | **20** | Conditionals & Wishes | Especially useful for hypothetical essay situations |
 
-📥 **Book:** [Download / Access the book](https://www.google.com/search?q=understanding+and+using+english+grammar+5th+edition+pdf&sca_esv=a520d1af67a5285d&biw=1710&bih=985&sxsrf=APpeQnu5KJqoz7gLAfFGcJ1v4vN8TTO90g%3A1790936388336&ei=RIW_aveBFP_p7M8PxdmNkAQ&oq=Download+Understanding+and+Using+English+Grammar&gs_lp=Egxnd3Mtd2l6LXNlcnAiMERvd25sb2FkIFVuZGVyc3RhbmRpbmcgYW5kIFVzaW5nIEVuZ2xpc2ggR3JhbW1hcioKCAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIKEAAYRxjWBBiwAzIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQEyFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBMhcQLhjcBhi4BhjaBhjYAhjIAxiwA9gBATIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQEyFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBMhcQLhjcBhi4BhjaBhjYAhjIAxiwA9gBATIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQEyFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBSOkjUABYAHABeAGQAQCYAQCgAQCqAQC4AQHIAQCYAgGgAgaYAwCIBgGQBhC6BgYIARABGBmSBwExoAcAsgcAuAcAwgcDMi0xyAcEgAgB&sclient=gws-wiz-serp)
+🔗 **Book:** [Azar-Hagen Grammar Series on Pearson (official publisher page)](https://www.pearson.com/languages/educators/connected-english-learning-program/adult/azar-hagen-grammar-series.html)
 
 ---
 
@@ -52,25 +89,22 @@ Vocabulary resources and useful material for improving **IELTS vocabulary and Sp
 
 ### 📖 IELTS Reading
 
-Recommended resources and materials for IELTS Reading.
+For Reading, I recommend these two book series:
 
-🔗 Recommended resources coming soon.
+1. **Cambridge IELTS Academic** (my top recommendation): I recommend this one more, because its practice tests are closer in style to the real IELTS exam.
+2. **Inside Reading: The Academic Word List in Context** (Oxford University Press): a good supplement for building reading skills and academic vocabulary.
 
 ---
 
 ### 🎧 IELTS Listening
 
-Recommended resources and materials for IELTS Listening.
+For Listening, you can use the same **Cambridge books** mentioned in the [General Guide](#-ielts-general-guide).
 
-🔗 Recommended resources coming soon.
+**My tips:**
 
----
-
-### 📝 IELTS General Guide
-
-A general guide covering the overall IELTS preparation process, useful strategies, and practical tips.
-
-🔗 Coming soon.
+- **Practice at a higher speed.** On [Testino](https://testinno.ir/ielts), I used to set the Listening speed to **1.5x** to make the practice more challenging.
+- **Read the questions first.** Before each part starts, read the questions and highlight the key points.
+- **Use paper for drag-and-drop questions.** Write the options down on paper and connect them to the matching items. When the options are long, write a short summary of each one so you don't get confused.
 
 ---
 
