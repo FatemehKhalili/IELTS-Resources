@@ -1,3 +1,5 @@
+![IELTS Resources: study notes, Anki decks, and tips](assets/header.png)
+
 # 📚 IELTS Resources
 
 A collection of IELTS preparation resources, notes, vocabulary, grammar guides, and recommended materials.
