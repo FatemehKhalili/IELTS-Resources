@@ -103,11 +103,13 @@ An **English–Persian** collection of vocabulary, expressions, idioms, and coll
   - **English Collocations in Use** (Cambridge): for learning words that naturally go together.
   - **Oxford Word Skills** (Oxford): for learning and practicing vocabulary by topic.
 
-**Anki decks (English–Persian)**
+**My Anki decks (English–Persian)**
 
-Download a deck and open it with Anki to import it.
+These are flashcard decks that **I made myself** from the words and expressions I collected while studying for IELTS. Each card has an English word or expression on one side and its Persian meaning on the other, and Anki shows you the cards again over time so you don't forget them.
 
-| Deck | Content | Notes |
+To use them, install [Anki](https://apps.ankiweb.net/), download a deck from the table below, and open the file to import it.
+
+| Deck | Content | Words & phrases |
 |---|---|---|
 | [Cambridge IELTS](anki/cambridge-ielts.apkg?raw=true) | Vocabulary from the Reading passages of book 6 (Tests 1–4), book 7 (Test 1), and book 8 (Test 1) | 651 |
 | [Mindset 1](anki/mindset-1.apkg?raw=true) | Vocabulary from Units 1–8 | 156 |
