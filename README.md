@@ -34,6 +34,8 @@ If you finish the series and want more practice, these are also good Cambridge r
 
 To simulate the IELTS exam and practice your English, you can use [Testino](https://testinno.ir/ielts). All the tests from the Cambridge series mentioned above are available on this website, along with other resources you can use.
 
+What makes it especially useful is that its tests **simulate the exact interface of the computer-based IELTS exam**, so you can get used to the real test environment.
+
 It also has some useful features:
 
 - AI-powered Writing correction
