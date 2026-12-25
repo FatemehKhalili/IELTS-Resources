@@ -45,6 +45,13 @@ It also has some useful features:
 
 You need to buy a subscription to use all of the features, but in my opinion, it is really worth the price. You can still use some of the features without a subscription.
 
+**5. Don't forget spelling**
+
+Spelling is extremely important, not only in Writing but also in Listening and Reading answers.
+
+- Keep a list of the words you misspell in all your practice tests.
+- Practice this list in the last few days before your test, so you don't make the same mistakes in the exam.
+
 ---
 
 ### ✍️ IELTS Writing
