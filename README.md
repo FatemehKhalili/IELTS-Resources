@@ -126,6 +126,9 @@ To use them, install [Anki](https://apps.ankiweb.net/), download a deck from the
 
 **Speaking**
 
+- **Clarity and fluency matter more than speed.** You don't need to speak fast. Find a pace that lets you speak clearly, smoothly, and without stress.
+- **Practice regularly with a partner.** Find a language partner or arrange regular speaking sessions with your friends. It doesn't have to be in person; you can talk online.
+- **Practice with AI.** You can even use AI tools as a speaking partner.
 - **Practice with an app.** You can use [IELTS Speaking Assistant](https://play.google.com/store/apps/details?id=com.rocketraven.ieltsapp&hl=en_GB) (Android) to practice Speaking.
 - **Practice different topics.** In addition to the topics in the Cambridge books, you can use the **Makkar IELTS Speaking** books.
 
