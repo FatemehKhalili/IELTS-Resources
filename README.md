@@ -1,4 +1,4 @@
-![IELTS Resources: Reading, Listening, Writing, Speaking, Vocabulary, and Grammar](assets/header.png)
+![IELTS Resources: Reading, Listening, Writing, Speaking, Vocabulary, and Grammar](assets/ielts-resources-header.png)
 
 # 📚 IELTS Resources
 
