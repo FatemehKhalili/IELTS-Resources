@@ -55,6 +55,8 @@ It includes topic-specific language, data-description vocabulary, sentence start
 
 🔗 [Mini-Dictionary for IELTS Writing](https://docs.google.com/document/d/1-rlfeTkY47ESAFO5awMjYAU-WSgcMjOzi8Fw-McI61U/edit?tab=t.vdt1lwwm4puv)
 
+For more topics and sample essays, you can also use the **Makkar IELTS Writing** books.
+
 ---
 
 ### 📚 IELTS Grammar
@@ -83,9 +85,15 @@ It is a comprehensive grammar book, but you don't need to study every chapter wi
 
 ### 🧠 IELTS Vocabulary & Speaking
 
-Vocabulary resources and useful material for improving **IELTS vocabulary and Speaking**.
+**Vocabulary**
 
-🔗 Coming soon.
+- **Use Anki for spaced repetition.** [Anki](https://apps.ankiweb.net/) is a flashcard app that helps you review words at regular intervals.
+- **Review the words you learn from Cambridge Reading tests.** Make sure you go over them regularly, because they help a lot in building and expanding your vocabulary for the IELTS exam.
+
+**Speaking**
+
+- **Practice with an app.** You can use [IELTS Speaking Assistant](https://play.google.com/store/apps/details?id=com.rocketraven.ieltsapp&hl=en_GB) (Android) to practice Speaking.
+- **Practice different topics.** In addition to the topics in the Cambridge books, you can use the **Makkar IELTS Speaking** books.
 
 ---
 
