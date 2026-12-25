@@ -20,7 +20,7 @@ The *Mindset for IELTS* books are the best choice for starting your IELTS prepar
 
 This is one of the best Cambridge series for practicing with full tests. The series currently runs from **book 1 to book 21**.
 
-- If your English is at an **intermediate level**, I suggest starting from **book 6**.
+- I suggest **skipping the first five books**. The higher your level, the higher the book number you can start from.
 - **Books 18 and later** are the most similar to recent IELTS exams, and naturally, they are also harder.
 
 **3. Extra practice**
@@ -102,7 +102,7 @@ For Listening, you can use the same **Cambridge books** mentioned in the [Genera
 
 **My tips:**
 
-- **Practice at a higher speed.** On [Testino](https://testinno.ir/ielts), I used to set the Listening speed to **1.5x** to make the practice more challenging.
+- **Practice at a higher speed.** On [Testino](https://testinno.ir/ielts), I used to set the Listening speed to **1.5x or more** to make the practice more challenging.
 - **Read the questions first.** Before each part starts, read the questions and highlight the key points.
 - **Use paper for drag-and-drop questions.** Write the options down on paper and connect them to the matching items. When the options are long, write a short summary of each one so you don't get confused.
 
