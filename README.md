@@ -1,4 +1,4 @@
-![IELTS Resources: study notes, Anki decks, and tips](assets/header.png)
+![IELTS Resources: Reading, Listening, Writing, Speaking, Vocabulary, and Grammar](assets/header.png)
 
 # 📚 IELTS Resources
 
